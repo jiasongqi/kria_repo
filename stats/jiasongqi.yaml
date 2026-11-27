@@ -1,0 +1,47 @@
+username: jiasongqi
+updatedAt: 2026-11-27T01:58:49.321Z
+skills:
+  verify:
+    count: 19
+    lastUsed: 2026-11-24T14:13:35.660Z
+  ys-deploy-test:
+    count: 6
+    lastUsed: 2026-11-25T03:31:07.364Z
+  ys-nacos:
+    count: 4
+    lastUsed: 2026-11-24T02:07:38.087Z
+  ys-dms-query:
+    count: 3
+    lastUsed: 2026-11-23T02:52:12.386Z
+  ys-git-flow:
+    count: 3
+    lastUsed: 2026-11-26T03:46:44.290Z
+  ys-dingtalk-aitable:
+    count: 3
+    lastUsed: 2026-11-24T06:29:40.948Z
+  ys-test-verify:
+    count: 3
+    lastUsed: 2026-11-25T03:53:45.877Z
+  ys-security-review:
+    count: 2
+    lastUsed: 2026-11-26T03:47:11.944Z
+  ys-dingtalk-doc:
+    count: 1
+    lastUsed: 2026-11-19T09:56:59.480Z
+  ys-prod-release:
+    count: 1
+    lastUsed: 2026-11-25T09:09:13.968Z
+  ys-debug:
+    count: 1
+    lastUsed: 2026-11-26T03:21:29.143Z
+interventions:
+  sessions: 29
+  interrupt: 12
+  toolReject: 9
+  correction: 11
+prompts: 836
+tokens:
+  input: 9940
+  output: 3242872
+  cacheRead: 1246322160
+  cacheCreation: 13709200
